@@ -1,0 +1,6 @@
+@MiniPerformanceReview.Api_HostAddress = http://localhost:5118
+
+GET {{MiniPerformanceReview.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

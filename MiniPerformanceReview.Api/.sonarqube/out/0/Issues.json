@@ -1,0 +1,3649 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "4.14.0.0",
+        "fileVersion": "4.14.0-3.25262.10 (8edf7bcd)",
+        "semanticVersion": "4.14.0",
+        "language": "en-US"
+      },
+      "results": [
+        {
+          "ruleId": "S2068",
+          "level": "warning",
+          "message": "\"password\" detected here, make sure this is not a hard-coded credential.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/appsettings.json",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 17,
+                  "endLine": 3,
+                  "endColumn": 128
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S2068",
+          "level": "warning",
+          "message": "\"password\" detected here, make sure this is not a hard-coded credential.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/appsettings.json",
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 21,
+                  "endLine": 18,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'MySql:CharSet' 25 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 29,
+                  "endLine": 16,
+                  "endColumn": 44
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 37,
+                  "endLine": 25,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 29,
+                  "endLine": 31,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 41,
+                  "startColumn": 37,
+                  "endLine": 41,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 43,
+                  "startColumn": 37,
+                  "endLine": 43,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 45,
+                  "startColumn": 37,
+                  "endLine": 45,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 59,
+                  "startColumn": 29,
+                  "endLine": 59,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 37,
+                  "endLine": 69,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 29,
+                  "endLine": 82,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 110,
+                  "startColumn": 29,
+                  "endLine": 110,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 138,
+                  "startColumn": 29,
+                  "endLine": 138,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 148,
+                  "startColumn": 37,
+                  "endLine": 148,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 162,
+                  "startColumn": 29,
+                  "endLine": 162,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 172,
+                  "startColumn": 37,
+                  "endLine": 172,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 187,
+                  "startColumn": 29,
+                  "endLine": 187,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 197,
+                  "startColumn": 37,
+                  "endLine": 197,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 199,
+                  "startColumn": 37,
+                  "endLine": 199,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 211,
+                  "startColumn": 29,
+                  "endLine": 211,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 246,
+                  "startColumn": 29,
+                  "endLine": 246,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 258,
+                  "startColumn": 37,
+                  "endLine": 258,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 283,
+                  "startColumn": 29,
+                  "endLine": 283,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 294,
+                  "startColumn": 37,
+                  "endLine": 294,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 313,
+                  "startColumn": 29,
+                  "endLine": 313,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 324,
+                  "startColumn": 37,
+                  "endLine": 324,
+                  "endColumn": 52
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 343,
+                  "startColumn": 29,
+                  "endLine": 343,
+                  "endColumn": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "10": null,
+              "11": null,
+              "12": null,
+              "13": null,
+              "14": null,
+              "15": null,
+              "16": null,
+              "17": null,
+              "18": null,
+              "19": null,
+              "2": null,
+              "20": null,
+              "21": null,
+              "22": null,
+              "23": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'utf8mb4' 25 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 16,
+                  "startColumn": 46,
+                  "endLine": 16,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 54,
+                  "endLine": 25,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 46,
+                  "endLine": 31,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 41,
+                  "startColumn": 54,
+                  "endLine": 41,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 43,
+                  "startColumn": 54,
+                  "endLine": 43,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 45,
+                  "startColumn": 54,
+                  "endLine": 45,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 59,
+                  "startColumn": 46,
+                  "endLine": 59,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 69,
+                  "startColumn": 54,
+                  "endLine": 69,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 82,
+                  "startColumn": 46,
+                  "endLine": 82,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 110,
+                  "startColumn": 46,
+                  "endLine": 110,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 138,
+                  "startColumn": 46,
+                  "endLine": 138,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 148,
+                  "startColumn": 54,
+                  "endLine": 148,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 162,
+                  "startColumn": 46,
+                  "endLine": 162,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 172,
+                  "startColumn": 54,
+                  "endLine": 172,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 187,
+                  "startColumn": 46,
+                  "endLine": 187,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 197,
+                  "startColumn": 54,
+                  "endLine": 197,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 199,
+                  "startColumn": 54,
+                  "endLine": 199,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 211,
+                  "startColumn": 46,
+                  "endLine": 211,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 246,
+                  "startColumn": 46,
+                  "endLine": 246,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 258,
+                  "startColumn": 54,
+                  "endLine": 258,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 283,
+                  "startColumn": 46,
+                  "endLine": 283,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 294,
+                  "startColumn": 54,
+                  "endLine": 294,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 313,
+                  "startColumn": 46,
+                  "endLine": 313,
+                  "endColumn": 55
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 324,
+                  "startColumn": 54,
+                  "endLine": 324,
+                  "endColumn": 63
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 343,
+                  "startColumn": 46,
+                  "endLine": 343,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "10": null,
+              "11": null,
+              "12": null,
+              "13": null,
+              "14": null,
+              "15": null,
+              "16": null,
+              "17": null,
+              "18": null,
+              "19": null,
+              "2": null,
+              "20": null,
+              "21": null,
+              "22": null,
+              "23": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'MySql:ValueGenerationStrategy' 12 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 23,
+                  "startColumn": 37,
+                  "endLine": 23,
+                  "endColumn": 68
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 38,
+                  "startColumn": 37,
+                  "endLine": 38,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 66,
+                  "startColumn": 37,
+                  "endLine": 66,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 89,
+                  "startColumn": 37,
+                  "endLine": 89,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 117,
+                  "startColumn": 37,
+                  "endLine": 117,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 145,
+                  "startColumn": 37,
+                  "endLine": 145,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 169,
+                  "startColumn": 37,
+                  "endLine": 169,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 194,
+                  "startColumn": 37,
+                  "endLine": 194,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 218,
+                  "startColumn": 37,
+                  "endLine": 218,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 253,
+                  "startColumn": 37,
+                  "endLine": 253,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 290,
+                  "startColumn": 37,
+                  "endLine": 290,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 320,
+                  "startColumn": 37,
+                  "endLine": 320,
+                  "endColumn": 68
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "10": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'longtext' 9 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 60,
+                  "endLine": 24,
+                  "endColumn": 70
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 40,
+                  "startColumn": 59,
+                  "endLine": 40,
+                  "endColumn": 69
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 44,
+                  "startColumn": 63,
+                  "endLine": 44,
+                  "endColumn": 73
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 63,
+                  "endLine": 68,
+                  "endColumn": 73
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 147,
+                  "startColumn": 58,
+                  "endLine": 147,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 196,
+                  "startColumn": 63,
+                  "endLine": 196,
+                  "endColumn": 73
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 198,
+                  "startColumn": 63,
+                  "endLine": 198,
+                  "endColumn": 73
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 257,
+                  "startColumn": 59,
+                  "endLine": 257,
+                  "endColumn": 69
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 323,
+                  "startColumn": 59,
+                  "endLine": 323,
+                  "endColumn": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'users' 15 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 34,
+                  "startColumn": 23,
+                  "endLine": 34,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 78,
+                  "startColumn": 41,
+                  "endLine": 78,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 100,
+                  "startColumn": 41,
+                  "endLine": 100,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 106,
+                  "startColumn": 41,
+                  "endLine": 106,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 128,
+                  "startColumn": 41,
+                  "endLine": 128,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 134,
+                  "startColumn": 41,
+                  "endLine": 134,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 158,
+                  "startColumn": 41,
+                  "endLine": 158,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 183,
+                  "startColumn": 41,
+                  "endLine": 183,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 236,
+                  "startColumn": 41,
+                  "endLine": 236,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 242,
+                  "startColumn": 41,
+                  "endLine": 242,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 279,
+                  "startColumn": 41,
+                  "endLine": 279,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 309,
+                  "startColumn": 41,
+                  "endLine": 309,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 440,
+                  "startColumn": 24,
+                  "endLine": 440,
+                  "endColumn": 31
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 446,
+                  "startColumn": 24,
+                  "endLine": 446,
+                  "endColumn": 31
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 484,
+                  "startColumn": 23,
+                  "endLine": 484,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "10": null,
+              "11": null,
+              "12": null,
+              "13": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'datetime(6)' 11 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 47,
+                  "startColumn": 62,
+                  "endLine": 47,
+                  "endColumn": 75
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 70,
+                  "startColumn": 62,
+                  "endLine": 70,
+                  "endColumn": 75
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 92,
+                  "startColumn": 63,
+                  "endLine": 92,
+                  "endColumn": 76
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 120,
+                  "startColumn": 63,
+                  "endLine": 120,
+                  "endColumn": 76
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 150,
+                  "startColumn": 62,
+                  "endLine": 150,
+                  "endColumn": 75
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 173,
+                  "startColumn": 62,
+                  "endLine": 173,
+                  "endColumn": 75
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 175,
+                  "startColumn": 62,
+                  "endLine": 175,
+                  "endColumn": 75
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 222,
+                  "startColumn": 63,
+                  "endLine": 222,
+                  "endColumn": 76
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 259,
+                  "startColumn": 64,
+                  "endLine": 259,
+                  "endColumn": 77
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 295,
+                  "startColumn": 61,
+                  "endLine": 295,
+                  "endColumn": 74
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 325,
+                  "startColumn": 64,
+                  "endLine": 325,
+                  "endColumn": 77
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'form_templates' 5 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 62,
+                  "startColumn": 23,
+                  "endLine": 62,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 207,
+                  "startColumn": 41,
+                  "endLine": 207,
+                  "endColumn": 57
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 230,
+                  "startColumn": 41,
+                  "endLine": 230,
+                  "endColumn": 57
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 352,
+                  "startColumn": 24,
+                  "endLine": 352,
+                  "endColumn": 40
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 481,
+                  "startColumn": 23,
+                  "endLine": 481,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'UserId' 13 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 79,
+                  "startColumn": 42,
+                  "endLine": 79,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 101,
+                  "startColumn": 42,
+                  "endLine": 101,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 107,
+                  "startColumn": 42,
+                  "endLine": 107,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 42,
+                  "endLine": 129,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 135,
+                  "startColumn": 42,
+                  "endLine": 135,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 159,
+                  "startColumn": 42,
+                  "endLine": 159,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 184,
+                  "startColumn": 42,
+                  "endLine": 184,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 237,
+                  "startColumn": 42,
+                  "endLine": 237,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 243,
+                  "startColumn": 42,
+                  "endLine": 243,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 280,
+                  "startColumn": 42,
+                  "endLine": 280,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 310,
+                  "startColumn": 42,
+                  "endLine": 310,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 395,
+                  "startColumn": 25,
+                  "endLine": 395,
+                  "endColumn": 33
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 400,
+                  "startColumn": 34,
+                  "endLine": 400,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "10": null,
+              "11": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null,
+              "7": null,
+              "8": null,
+              "9": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'hr_manager_assignments' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 85,
+                  "startColumn": 23,
+                  "endLine": 85,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 357,
+                  "startColumn": 24,
+                  "endLine": 357,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 363,
+                  "startColumn": 24,
+                  "endLine": 363,
+                  "endColumn": 48
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 454,
+                  "startColumn": 23,
+                  "endLine": 454,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'manager_employee_assignments' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 113,
+                  "startColumn": 23,
+                  "endLine": 113,
+                  "endColumn": 53
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 368,
+                  "startColumn": 24,
+                  "endLine": 368,
+                  "endColumn": 54
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 373,
+                  "startColumn": 24,
+                  "endLine": 373,
+                  "endColumn": 54
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 457,
+                  "startColumn": 23,
+                  "endLine": 457,
+                  "endColumn": 53
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'form_questions' 5 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 190,
+                  "startColumn": 23,
+                  "endLine": 190,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 267,
+                  "startColumn": 41,
+                  "endLine": 267,
+                  "endColumn": 57
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 333,
+                  "startColumn": 41,
+                  "endLine": 333,
+                  "endColumn": 57
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 347,
+                  "startColumn": 24,
+                  "endLine": 347,
+                  "endColumn": 40
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 475,
+                  "startColumn": 23,
+                  "endLine": 475,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'TemplateId' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 208,
+                  "startColumn": 42,
+                  "endLine": 208,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 231,
+                  "startColumn": 42,
+                  "endLine": 231,
+                  "endColumn": 54
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 348,
+                  "startColumn": 25,
+                  "endLine": 348,
+                  "endColumn": 37
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 415,
+                  "startColumn": 25,
+                  "endLine": 415,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'performance_forms' 8 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 23,
+                  "endLine": 214,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 273,
+                  "startColumn": 41,
+                  "endLine": 273,
+                  "endColumn": 60
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 303,
+                  "startColumn": 41,
+                  "endLine": 303,
+                  "endColumn": 60
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 339,
+                  "startColumn": 41,
+                  "endLine": 339,
+                  "endColumn": 60
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 404,
+                  "startColumn": 24,
+                  "endLine": 404,
+                  "endColumn": 43
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 409,
+                  "startColumn": 24,
+                  "endLine": 409,
+                  "endColumn": 43
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 414,
+                  "startColumn": 24,
+                  "endLine": 414,
+                  "endColumn": 43
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 478,
+                  "startColumn": 23,
+                  "endLine": 478,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null,
+              "6": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'manager_evaluations' 5 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 249,
+                  "startColumn": 23,
+                  "endLine": 249,
+                  "endColumn": 44
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 379,
+                  "startColumn": 24,
+                  "endLine": 379,
+                  "endColumn": 45
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 384,
+                  "startColumn": 24,
+                  "endLine": 384,
+                  "endColumn": 45
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 389,
+                  "startColumn": 24,
+                  "endLine": 389,
+                  "endColumn": 45
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 460,
+                  "startColumn": 23,
+                  "endLine": 460,
+                  "endColumn": 44
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'QuestionId' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 268,
+                  "startColumn": 42,
+                  "endLine": 268,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 334,
+                  "startColumn": 42,
+                  "endLine": 334,
+                  "endColumn": 54
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 390,
+                  "startColumn": 25,
+                  "endLine": 390,
+                  "endColumn": 37
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 436,
+                  "startColumn": 25,
+                  "endLine": 436,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'FormId' 6 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 274,
+                  "startColumn": 42,
+                  "endLine": 274,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 304,
+                  "startColumn": 42,
+                  "endLine": 304,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 340,
+                  "startColumn": 42,
+                  "endLine": 340,
+                  "endColumn": 50
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 380,
+                  "startColumn": 25,
+                  "endLine": 380,
+                  "endColumn": 33
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 420,
+                  "startColumn": 25,
+                  "endLine": 420,
+                  "endColumn": 33
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 431,
+                  "startColumn": 25,
+                  "endLine": 431,
+                  "endColumn": 33
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'performance_grades' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 286,
+                  "startColumn": 23,
+                  "endLine": 286,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 419,
+                  "startColumn": 24,
+                  "endLine": 419,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 425,
+                  "startColumn": 24,
+                  "endLine": 425,
+                  "endColumn": 44
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 469,
+                  "startColumn": 23,
+                  "endLine": 469,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'self_evaluations' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 316,
+                  "startColumn": 23,
+                  "endLine": 316,
+                  "endColumn": 41
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 430,
+                  "startColumn": 24,
+                  "endLine": 430,
+                  "endColumn": 42
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 435,
+                  "startColumn": 24,
+                  "endLine": 435,
+                  "endColumn": 42
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 472,
+                  "startColumn": 23,
+                  "endLine": 472,
+                  "endColumn": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S1192",
+          "level": "warning",
+          "message": "Define a constant instead of using this literal 'ManagerId' 4 times.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 358,
+                  "startColumn": 42,
+                  "endLine": 358,
+                  "endColumn": 53
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 364,
+                  "startColumn": 25,
+                  "endLine": 364,
+                  "endColumn": 36
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 374,
+                  "startColumn": 34,
+                  "endLine": 374,
+                  "endColumn": 45
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 385,
+                  "startColumn": 25,
+                  "endLine": 385,
+                  "endColumn": 36
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null,
+              "1": null,
+              "2": null
+            }
+          }
+        },
+        {
+          "ruleId": "S4487",
+          "level": "warning",
+          "message": "Remove this unread private field '_evals' or refactor the code to use its value.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 45,
+                  "endLine": 18,
+                  "endColumn": 51
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S4487",
+          "level": "warning",
+          "message": "Remove this unread private field '_notify' or refactor the code to use its value.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 47,
+                  "endLine": 20,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Prefer 'static readonly' fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Validators/AuthValidators.cs",
+                "region": {
+                  "startLine": 13,
+                  "startColumn": 51,
+                  "endLine": 13,
+                  "endColumn": 97
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "source"
+            }
+          }
+        },
+        {
+          "ruleId": "S2068",
+          "level": "warning",
+          "message": "\"password\" detected here, make sure this is not a hard-coded credential.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 52,
+                  "startColumn": 13,
+                  "endLine": 52,
+                  "endColumn": 110
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/AdminDtos.cs",
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 44,
+                  "endLine": 6,
+                  "endColumn": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/AdminDtos.cs",
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 45,
+                  "endLine": 4,
+                  "endColumn": 49
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6960",
+          "level": "warning",
+          "message": "This controller has multiple responsibilities and could be split into 2 smaller controllers.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 9,
+                  "startColumn": 14,
+                  "endLine": 9,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 64,
+                  "endLine": 31,
+                  "endColumn": 69
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 64,
+                  "endLine": 20,
+                  "endColumn": 72
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 42,
+                  "startColumn": 58,
+                  "endLine": 42,
+                  "endColumn": 78
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 49,
+                  "startColumn": 58,
+                  "endLine": 49,
+                  "endColumn": 72
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": "May belong to responsibility #1.",
+              "1": "May belong to responsibility #1.",
+              "2": "May belong to responsibility #2.",
+              "3": "May belong to responsibility #2."
+            }
+          }
+        },
+        {
+          "ruleId": "CA1845",
+          "level": "note",
+          "message": "Use span-based 'string.Concat' and 'AsSpan' instead of 'Substring'",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 38,
+                  "startColumn": 28,
+                  "endLine": 38,
+                  "endColumn": 79
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S2245",
+          "level": "warning",
+          "message": "Make sure that using this pseudorandom number generator is safe here.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Services/OtpService.cs",
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 20,
+                  "endLine": 28,
+                  "endColumn": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/AdminDtos.cs",
+                "region": {
+                  "startLine": 5,
+                  "startColumn": 51,
+                  "endLine": 5,
+                  "endColumn": 60
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1860",
+          "level": "note",
+          "message": "Prefer comparing 'Count' to 0 rather than using 'Any()', both for clarity and for performance",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/EmployeeController.cs",
+                "region": {
+                  "startLine": 76,
+                  "startColumn": 17,
+                  "endLine": 76,
+                  "endColumn": 43
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "DiagnosticPropertyKey": "Count"
+            }
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/ManagerDtos.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 44,
+                  "endLine": 3,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/HrDtos.cs",
+                "region": {
+                  "startLine": 10,
+                  "startColumn": 35,
+                  "endLine": 10,
+                  "endColumn": 45
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/EmployeeDtos.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 41,
+                  "endLine": 3,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3878",
+          "level": "warning",
+          "message": "Remove this array creation and simply pass the elements.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 287,
+                  "startColumn": 40,
+                  "endLine": 296,
+                  "endColumn": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/HrDtos.cs",
+                "region": {
+                  "startLine": 12,
+                  "startColumn": 32,
+                  "endLine": 12,
+                  "endColumn": 38
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/DTOs/HrDtos.cs",
+                "region": {
+                  "startLine": 12,
+                  "startColumn": 45,
+                  "endLine": 12,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3776",
+          "level": "warning",
+          "message": "Refactor this method to reduce its Cognitive Complexity from 21 to the 15 allowed.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 197,
+                  "startColumn": 67,
+                  "endLine": 197,
+                  "endColumn": 77
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 215,
+                  "startColumn": 13,
+                  "endLine": 215,
+                  "endColumn": 14
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 216,
+                  "startColumn": 69,
+                  "endLine": 216,
+                  "endColumn": 70
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 223,
+                  "startColumn": 13,
+                  "endLine": 223,
+                  "endColumn": 14
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 224,
+                  "startColumn": 69,
+                  "endLine": 224,
+                  "endColumn": 70
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 237,
+                  "startColumn": 42,
+                  "endLine": 237,
+                  "endColumn": 43
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 238,
+                  "startColumn": 48,
+                  "endLine": 238,
+                  "endColumn": 49
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 240,
+                  "startColumn": 5,
+                  "endLine": 240,
+                  "endColumn": 6
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 241,
+                  "startColumn": 9,
+                  "endLine": 241,
+                  "endColumn": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": "+2 (incl 1 for nesting)",
+              "1": "+4 (incl 3 for nesting)",
+              "2": "+2 (incl 1 for nesting)",
+              "3": "+4 (incl 3 for nesting)",
+              "4": "+2 (incl 1 for nesting)",
+              "5": "+2 (incl 1 for nesting)",
+              "6": "+2 (incl 1 for nesting)",
+              "7": "+3 (incl 2 for nesting)"
+            }
+          }
+        },
+        {
+          "ruleId": "S3776",
+          "level": "warning",
+          "message": "Refactor this method to reduce its Cognitive Complexity from 19 to the 15 allowed.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 252,
+                  "startColumn": 34,
+                  "endLine": 252,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 269,
+                  "startColumn": 5,
+                  "endLine": 269,
+                  "endColumn": 12
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 272,
+                  "startColumn": 13,
+                  "endLine": 272,
+                  "endColumn": 14
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 273,
+                  "startColumn": 69,
+                  "endLine": 273,
+                  "endColumn": 70
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 280,
+                  "startColumn": 13,
+                  "endLine": 280,
+                  "endColumn": 14
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 281,
+                  "startColumn": 69,
+                  "endLine": 281,
+                  "endColumn": 70
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 293,
+                  "startColumn": 22,
+                  "endLine": 293,
+                  "endColumn": 23
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 294,
+                  "startColumn": 25,
+                  "endLine": 294,
+                  "endColumn": 26
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 295,
+                  "startColumn": 40,
+                  "endLine": 295,
+                  "endColumn": 41
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": "+1",
+              "1": "+2 (incl 1 for nesting)",
+              "2": "+4 (incl 3 for nesting)",
+              "3": "+2 (incl 1 for nesting)",
+              "4": "+4 (incl 3 for nesting)",
+              "5": "+2 (incl 1 for nesting)",
+              "6": "+2 (incl 1 for nesting)",
+              "7": "+2 (incl 1 for nesting)"
+            }
+          }
+        },
+        {
+          "ruleId": "S3358",
+          "level": "warning",
+          "message": "Extract this nested ternary operation into an independent statement.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 240,
+                  "startColumn": 7,
+                  "endLine": 242,
+                  "endColumn": 47
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S5122",
+          "level": "warning",
+          "message": "Make sure this permissive CORS policy is safe here.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Program.cs",
+                "region": {
+                  "startLine": 75,
+                  "startColumn": 9,
+                  "endLine": 76,
+                  "endColumn": 30
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6960",
+          "level": "warning",
+          "message": "This controller has multiple responsibilities and could be split into 2 smaller controllers.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 14,
+                  "startColumn": 14,
+                  "endLine": 14,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 30,
+                  "startColumn": 58,
+                  "endLine": 30,
+                  "endColumn": 68
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 164,
+                  "startColumn": 54,
+                  "endLine": 164,
+                  "endColumn": 64
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 113,
+                  "startColumn": 58,
+                  "endLine": 113,
+                  "endColumn": 70
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 68,
+                  "startColumn": 71,
+                  "endLine": 68,
+                  "endColumn": 79
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 137,
+                  "startColumn": 54,
+                  "endLine": 137,
+                  "endColumn": 64
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 58,
+                  "startColumn": 58,
+                  "endLine": 58,
+                  "endColumn": 74
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 96,
+                  "startColumn": 58,
+                  "endLine": 96,
+                  "endColumn": 82
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 89,
+                  "startColumn": 58,
+                  "endLine": 89,
+                  "endColumn": 76
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/AdminController.cs",
+                "region": {
+                  "startLine": 103,
+                  "startColumn": 68,
+                  "endLine": 103,
+                  "endColumn": 80
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": "May belong to responsibility #1.",
+              "1": "May belong to responsibility #1.",
+              "2": "May belong to responsibility #1.",
+              "3": "May belong to responsibility #1.",
+              "4": "May belong to responsibility #1.",
+              "5": "May belong to responsibility #1.",
+              "6": "May belong to responsibility #2.",
+              "7": "May belong to responsibility #2.",
+              "8": "May belong to responsibility #2."
+            }
+          }
+        },
+        {
+          "ruleId": "CA1825",
+          "level": "note",
+          "message": "Avoid unnecessary zero-length array allocations.  Use Array.Empty<string>() instead.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Program.cs",
+                "region": {
+                  "startLine": 98,
+                  "startColumn": 27,
+                  "endLine": 98,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Prefer 'static readonly' fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Program.cs",
+                "region": {
+                  "startLine": 98,
+                  "startColumn": 27,
+                  "endLine": 98,
+                  "endColumn": 42
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "value"
+            }
+          }
+        },
+        {
+          "ruleId": "ASP0025",
+          "level": "note",
+          "message": "Use AddAuthorizationBuilder to register authorization services and construct policies",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Program.cs",
+                "region": {
+                  "startLine": 61,
+                  "startColumn": 1,
+                  "endLine": 67,
+                  "endColumn": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1860",
+          "level": "note",
+          "message": "Prefer comparing 'Count' to 0 rather than using 'Any()', both for clarity and for performance",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 271,
+                  "startColumn": 27,
+                  "endLine": 271,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "DiagnosticPropertyKey": "Count"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1860",
+          "level": "note",
+          "message": "Prefer comparing 'Count' to 0 rather than using 'Any()', both for clarity and for performance",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 279,
+                  "startColumn": 30,
+                  "endLine": 279,
+                  "endColumn": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "DiagnosticPropertyKey": "Count"
+            }
+          }
+        },
+        {
+          "ruleId": "S6966",
+          "level": "warning",
+          "message": "Await RunAsync instead.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Program.cs",
+                "region": {
+                  "startLine": 129,
+                  "startColumn": 1,
+                  "endLine": 129,
+                  "endColumn": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1860",
+          "level": "note",
+          "message": "Prefer comparing 'Count' to 0 rather than using 'Any()', both for clarity and for performance",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 214,
+                  "startColumn": 27,
+                  "endLine": 214,
+                  "endColumn": 50
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "DiagnosticPropertyKey": "Count"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1860",
+          "level": "note",
+          "message": "Prefer comparing 'Count' to 0 rather than using 'Any()', both for clarity and for performance",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Controllers/HrController.cs",
+                "region": {
+                  "startLine": 222,
+                  "startColumn": 30,
+                  "endLine": 222,
+                  "endColumn": 56
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "DiagnosticPropertyKey": "Count"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Prefer 'static readonly' fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 358,
+                  "startColumn": 26,
+                  "endLine": 358,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "columns"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Prefer 'static readonly' fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 374,
+                  "startColumn": 26,
+                  "endLine": 374,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "columns"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Prefer 'static readonly' fields over constant array arguments if the called method is called repeatedly and is not mutating the passed array",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///D:/Performance_Dashboard/MiniPerformanceReview.Api/Migrations/20250913093347_Init.cs",
+                "region": {
+                  "startLine": 400,
+                  "startColumn": 26,
+                  "endLine": 400,
+                  "endColumn": 60
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "columns"
+            }
+          }
+        }
+      ],
+      "rules": {
+        "ASP0025": {
+          "id": "ASP0025",
+          "shortDescription": "Use AddAuthorizationBuilder",
+          "defaultLevel": "note",
+          "helpUri": "https://aka.ms/aspnet/analyzers",
+          "properties": {
+            "category": "Usage",
+            "isEnabledByDefault": true
+          }
+        },
+        "CA1825": {
+          "id": "CA1825",
+          "shortDescription": "Avoid zero-length array allocations",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1825",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1845": {
+          "id": "CA1845",
+          "shortDescription": "Use span-based 'string.Concat'",
+          "fullDescription": "It is more efficient to use 'AsSpan' and 'string.Concat', instead of 'Substring' and a concatenation operator.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1845",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1860": {
+          "id": "CA1860",
+          "shortDescription": "Avoid using 'Enumerable.Any()' extension method",
+          "fullDescription": "Prefer using 'IsEmpty', 'Count' or 'Length' properties whichever available, rather than calling 'Enumerable.Any()'. The intent is clearer and it is more performant than using 'Enumerable.Any()' extension method.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1860",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1861": {
+          "id": "CA1861",
+          "shortDescription": "Avoid constant arrays as arguments",
+          "fullDescription": "Constant arrays passed as arguments are not reused when called repeatedly, which implies a new array is created each time. Consider extracting them to 'static readonly' fields to improve performance if the passed array is not mutated within the called method.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1861",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "S1192": {
+          "id": "S1192",
+          "shortDescription": "String literals should not be duplicated",
+          "fullDescription": "Duplicated string literals make the process of refactoring complex and error-prone, as any change would need to be propagated on all occurrences.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-1192",
+          "properties": {
+            "category": "Minor Code Smell",
+            "isEnabledByDefault": false,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S2068": {
+          "id": "S2068",
+          "shortDescription": "Hard-coded credentials are security-sensitive",
+          "fullDescription": "Because it is easy to extract strings from an application source code or binary, credentials should not be hard-coded. This is particularly true for applications that are distributed or that are open-source.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-2068",
+          "properties": {
+            "category": "Blocker Security Hotspot",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S2245": {
+          "id": "S2245",
+          "shortDescription": "Using pseudorandom number generators (PRNGs) is security-sensitive",
+          "fullDescription": "PRNGs are algorithms that produce sequences of numbers that only approximate true randomness. While they are suitable for applications like simulations or modeling, they are not appropriate for security-sensitive contexts because their outputs can be predictable if the internal state is known.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-2245",
+          "properties": {
+            "category": "Critical Security Hotspot",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S3358": {
+          "id": "S3358",
+          "shortDescription": "Ternary operators should not be nested",
+          "fullDescription": "Nested ternaries are hard to read and can make the order of operations complex to understand.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-3358",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S3776": {
+          "id": "S3776",
+          "shortDescription": "Cognitive Complexity of methods should not be too high",
+          "fullDescription": "This rule raises an issue when the code cognitive complexity of a function is above a certain threshold.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-3776",
+          "properties": {
+            "category": "Critical Code Smell",
+            "isEnabledByDefault": false,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S3878": {
+          "id": "S3878",
+          "shortDescription": "Arrays should not be created for params parameters",
+          "fullDescription": "Creating an array or using a collection expression solely for the purpose of passing it to a params parameter is unnecessary. Simply pass the elements directly, and they will be automatically consolidated into the appropriate collection type.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-3878",
+          "properties": {
+            "category": "Minor Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S4487": {
+          "id": "S4487",
+          "shortDescription": "Unread \"private\" fields should be removed",
+          "fullDescription": "Private fields which are written but never read are a case of \"dead store\". Changing the value of such a field is useless and most probably indicates an error in the code.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-4487",
+          "properties": {
+            "category": "Critical Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S5122": {
+          "id": "S5122",
+          "shortDescription": "Having a permissive Cross-Origin Resource Sharing policy is security-sensitive",
+          "fullDescription": "Having a permissive Cross-Origin Resource Sharing policy is security-sensitive. It has led in the past to the following vulnerabilities:",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-5122",
+          "properties": {
+            "category": "Minor Security Hotspot",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S6960": {
+          "id": "S6960",
+          "shortDescription": "Controllers should not have mixed responsibilities",
+          "fullDescription": "ASP.NET controllers should not have mixed responsibilities. Following the Single Responsibility Principle (SRP), they should be kept lean and focused on a single, separate concern. In short, they should have a single reason to change.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-6960",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S6964": {
+          "id": "S6964",
+          "shortDescription": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "fullDescription": "\"Under-posting\" refers to a situation where a client sends less data than expected to the server during an HTTP request, for example when the client omits some properties from the request body that the server expects to receive.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-6964",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S6966": {
+          "id": "S6966",
+          "shortDescription": "Awaitable method should be used",
+          "fullDescription": "In an async method, any blocking operations should be avoided.",
+          "defaultLevel": "warning",
+          "helpUri": "https://rules.sonarsource.com/csharp/RSPEC-6966",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+projectKey=PerformaceDashboard
+serverUrl=http://127.0.0.1:9000
+serverVersion=25.1.0.102122
+dashboardUrl=http://127.0.0.1:9000/dashboard?id=PerformaceDashboard
+ceTaskId=362fa712-8d72-4d50-b984-c15195f8161f
+ceTaskUrl=http://127.0.0.1:9000/api/ce/task?id=362fa712-8d72-4d50-b984-c15195f8161f

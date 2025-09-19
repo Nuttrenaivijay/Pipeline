@@ -1,0 +1,9 @@
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.csproj.AssemblyReference.cache
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.AssemblyInfoInputs.cache
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.AssemblyInfo.cs
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.csproj.CoreCompileInputs.cache
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Performance_Dashboard\MiniPerformanceReview.Api\obj\Debug\net9.0\MiniPerformanceReview.Api.sourcelink.json
